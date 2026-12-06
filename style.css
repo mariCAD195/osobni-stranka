@@ -1,3 +1,27 @@
+:root {
+    color-scheme: light;
+
+    --bg-color: #fff5f8;
+    --text-color: #29202a;
+    --card-color: #ffffff;
+    --accent-color: #a63d70;
+    --border-color: #d8b8c8;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+}
+
+a {
+    color: var(--accent-color);
+}
+
 .site-header nav ul {
     display: flex;
     flex-direction: column;
@@ -111,6 +135,18 @@ td {
     .site-header nav ul {
         flex-wrap: wrap;
         gap: 0.75rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        --bg-color: #19151c;
+        --text-color: #f5eaf2;
+        --card-color: #29212e;
+        --accent-color: #ff9bc9;
+        --border-color: #76566d;
     }
 }
 
