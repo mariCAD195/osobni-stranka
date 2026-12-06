@@ -260,3 +260,25 @@ td {
         outline-offset: 3px;
     }
 }
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+    :root {
+        color-scheme: dark;
+
+        --bg-color: #000000;
+        --text-color: #ffffff;
+        --card-color: #000000;
+        --accent-color: #ffffff;
+        --border-color: #ffffff;
+    }
+
+    a {
+        color: #ffffff;
+        text-decoration: underline;
+    }
+
+    .card,
+    article {
+        border: 2px solid #ffffff;
+    }
+}
