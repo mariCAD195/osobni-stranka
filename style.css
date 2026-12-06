@@ -226,3 +226,37 @@ td {
         -webkit-backdrop-filter: none;
     }
 }
+
+@media (forced-colors: active) {
+    body {
+        background-color: Canvas;
+        color: CanvasText;
+    }
+
+    .card,
+    article,
+    section {
+        background-color: Canvas;
+        color: CanvasText;
+        border: 2px solid CanvasText;
+        box-shadow: none;
+    }
+
+    a {
+        color: LinkText;
+        text-decoration: underline;
+    }
+
+    button {
+        color: ButtonText;
+        background-color: ButtonFace;
+        border: 2px solid ButtonText;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+        outline: 3px solid Highlight;
+        outline-offset: 3px;
+    }
+}
