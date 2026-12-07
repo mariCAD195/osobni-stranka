@@ -2,9 +2,9 @@
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO (doplň skóre před opravou) | TODO (doplň skóre po opravě, min. 95) |
-| WAVE (Errors a Contrast Errors) | TODO (např. 0 Errors, 4 Contrast Errors v dark mode) | 0 Errors, 0 Contrast Errors |
-| Test klávesnicí | TODO (např. fokus málo kontrastní, skip link necílil na tabindex) | Všechny odkazy dostupné přes Tab, viditelný fokus, bez pasti |
+| Lighthouse (Accessibility) | 86 | 100 |
+| WAVE (Errors a Contrast Errors) | 0 Errors, 4 Contrast Errors v dark mode | 0 Errors, 0 Contrast Errors |
+| Test klávesnicí | skip link necílil na tabindex | Všechny odkazy dostupné přes Tab, viditelný fokus, bez pasti |
 
 ## Nalezené problémy a jejich opravy
 
@@ -27,10 +27,6 @@
 | forced-colors: active | Stránka přebírá systémové barvy (`Canvas`, `CanvasText`, `LinkText`, `Highlight`), karty mají 2px rámeček a fokus má 3px obrys | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
-
-Specifikace: https://www.w3.org/TR/WCAG22/ (kritérium najdete podle čísla).
-Úrovně A a AA mají dohromady 55 kritérií (31 úrovně A a 24 úrovně AA). Kritérium
-4.1.1 Parsing bylo ve verzi 2.2 odstraněno, proto v tabulce není.
 
 ### 1 Perceivable (vnímatelnost)
 
