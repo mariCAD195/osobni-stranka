@@ -1,6 +1,7 @@
 :root {
     color-scheme: light;
 
+    --link: #6b2edb;
     --bg-color: #fff5f8;
     --text-color: #29202a;
     --card-color: #ffffff;
@@ -92,7 +93,7 @@ img {
 }
 
 a {
-    color: #8b3a62;
+    color: var(--link);
 }
 
 a:focus-visible,
