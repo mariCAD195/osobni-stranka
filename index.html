@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <title>Mariana Tumova – osobní stránka</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <h1>Mariana Tumova</h1>
-    <p>Starving artist.</p>
+    <p lang="en">Starving artist.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -24,72 +23,73 @@
     </nav>
   </header>
 
-  <main id="obsah">
+  <main id="obsah" tabindex="-1">
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-        <figure><img src="img/legoFrog.webp" alt="">
-          <figcaption>me.</figcaption>
-        </figure>
-      <p>i am a depressed artist, a depressed being with anger issues who is alwayes tired...and hungry. Please like and subscribe so i can buy another pomegranade.</p>
+      <figure>
+        <img src="img/legoFrog.webp" alt="Lego žába">
+        <figcaption lang="en">me.</figcaption>
+      </figure>
+      <p lang="en">I am a depressed artist, a depressed being with anger issues who is always tired... and hungry. Please like and subscribe so I can buy another pomegranate.</p>
     </section>
 
-    <h2 id="projekty-nadpis">Projekty</h2>
     <section id="projekty" aria-labelledby="projekty-nadpis">
+      <h2 id="projekty-nadpis">Projekty</h2>
 
-    <article class="card">
-        <h3>Pokemon scanner</h3>
-        <img src="img/pokemonScanner.webp"
-             alt="Prototyp skeneru Pokémon karet">
-        <p>Work in progress: a small scanner to identify Pokémon cards.</p>
-    </article>
+      <div class="projects-grid">
+        <article class="card">
+          <h3 lang="en">Pokemon scanner</h3>
+          <img src="img/pokemonScanner.webp" alt="Prototyp skeneru Pokémon karet">
+          <p lang="en">Work in progress: a small scanner to identify Pokémon cards.</p>
+        </article>
 
-    <article class="card">
-        <h3>The Greatest Tiny Music Player</h3>
-        <img src="img/musicPlayer.webp"
-             alt="Rozhraní mého Java hudebního přehrávače">
-        <p>A partially working Java music player.</p>
-    </article>
+        <article class="card">
+          <h3 lang="en">The Greatest Tiny Music Player</h3>
+          <img src="img/musicPlayer.webp" alt="Rozhraní mého Java hudebního přehrávače">
+          <p lang="en">A partially working Java music player.</p>
+        </article>
 
-    <article class="card">
-        <h3>3D printed trash can</h3>
-        <img src="img/trashFish.webp"
-             alt="3D tištěný odpadkový koš ve tvaru ryby">
-        <p>A fully functional 3D printed trash can shaped like a fish, with a jaw lid.</p>
-    </article>
+        <article class="card">
+          <h3 lang="en">3D printed trash can</h3>
+          <img src="img/trashFish.webp" alt="3D tištěný odpadkový koš ve tvaru ryby">
+          <p lang="en">A fully functional 3D printed trash can shaped like a fish, with a jaw lid.</p>
+        </article>
+      </div>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
-      <table>
-        <caption>Languages</caption>
-        <thead>
-          <tr>
-            <th scope="col">language</th>
-            <th scope="col">level</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">English</th>
-            <td>C1</td>
-          </tr>
-          <tr>
-            <th scope="row">Dutch</th>
-            <td>A1</td>
-          </tr>
-          <tr>
-            <th scope="row">Japanese</th>
-            <td>A2</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-wrapper">
+        <table lang="en">
+          <caption>Languages</caption>
+          <thead>
+            <tr>
+              <th scope="col">Language</th>
+              <th scope="col">Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">English</th>
+              <td>C1</td>
+            </tr>
+            <tr>
+              <th scope="row">Dutch</th>
+              <td>A1</td>
+            </tr>
+            <tr>
+              <th scope="row">Japanese</th>
+              <td>A2</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
         <p>E-mail: <a href="mailto:tumovamariana@gmail.com">tumovamariana@gmail.com</a></p>
       </address>
     </section>
@@ -97,7 +97,7 @@
   </main>
 
   <footer>
-    <p>©2026 Tumova</p>
+    <p>© 2026 Tumova</p>
   </footer>
 </body>
 </html>
